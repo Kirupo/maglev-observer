@@ -2,7 +2,7 @@
   Maglev controller: observer-based discrete LQR with integral action, 2 kHz on an ESP32.
   Gains come from sim/maglev_design.m -> maglev_gains.h (regenerate after bench identification).
 
-  Hardware: hardware/maglev_driver (KiCad), connector J3 -> ESP32 DevKit
+  Hardware: pcb/kicad (KiCad), connector J3 -> ESP32 DevKit
     J3.1 5V   -> VIN        J3.4 PWM   <- GPIO25  (TC4427 -> IRLZ44N, 20 kHz)
     J3.2 GND  -> GND        J3.5 HALL  -> GPIO36  (SS49E on 3V3A, RC 470R/22nF)
     J3.3 3V3  -> 3V3        J3.6 ISNS  -> GPIO39  (INA180A1 x20 on 0.05R: 1.0 V/A)

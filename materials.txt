@@ -1,6 +1,6 @@
 MATERIALS - 04 Maglev (observer + LQR)
 Status: HAVE = already owned / shop | BUY = need to get
-Driver board BOM with footprints: hardware/maglev_driver/fab/maglev_driver_bom.csv
+Driver board BOM with footprints: pcb/kicad/fab/maglev_driver_bom.csv
 =====================================================================
 Item                                   Qty      Spec / notes                         Status
 ---------------------------------------------------------------------
@@ -11,7 +11,7 @@ Steel ball 20 mm (bearing ball)        2        levitated object                
 SS49E linear Hall sensor               3        gap sensor (runs on 3.3 V)            BUY
 JST-XH 3-pin cable                     1        Hall -> board J4                      BUY
 Coil former + stand (3D print / acrylic) 1                                            MAKE (shop)
--- Driver board (hardware/maglev_driver) --
+-- Driver board (pcb/kicad) --
 PCB 95 x 60 mm, 2 layer (JLCPCB)       5        gerber zip in fab/                    BUY
 IRLZ44N MOSFET (TO-220)                1        Q1 coil switch                        BUY
 TC4427 gate driver (DIP-8) + socket    1        U2                                    BUY

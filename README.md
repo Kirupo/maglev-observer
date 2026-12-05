@@ -15,9 +15,9 @@ A state observer with the full output model y = a_x*x + a_i*i recovers the true 
 
 The plant numbers (R, L, hold current, Hall sensitivities) are **placeholders until the bench identification**.
 
-## Hardware: driver board (`hardware/maglev_driver`, KiCad 9)
+## PCB: driver board (`pcb/kicad`, KiCad 9)
 95 x 60 mm, 2 layers, hand-solderable (0805 / SOT-23 / through-hole), JLCPCB standard rules
-(0.2 mm min track and clearance, 0.3 mm min drill). DRC: 0 errors. Fabrication files are in `hardware/maglev_driver/fab/`
+(0.2 mm min track and clearance, 0.3 mm min drill). DRC: 0 errors. Fabrication files are in `pcb/kicad/fab/`
 (`maglev_driver_JLCPCB_gerbers.zip`, BOM, schematic PDF).
 
 | Block | Parts | Why |

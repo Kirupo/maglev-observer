@@ -1,0 +1,22 @@
+** Drc report for maglev_driver.kicad_pcb **
+** Created on 2026-12-05T09:24:28+0300 **
+
+** Found 4 DRC violations **
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(104.0000 mm, 104.0000 mm): Footprint MH1
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(104.0000 mm, 144.0000 mm): Footprint MH3
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(191.0000 mm, 104.0000 mm): Footprint MH2
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(191.0000 mm, 156.0000 mm): Footprint MH4
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,17 @@
+# secrets
+secrets.h
+.env
+# KiCad / tool scratch
+*-backups/
+.mcp-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+*.dsn
+*.ses
+# CODESYS user options
+*.opt
+# OS
+Thumbs.db
+.DS_Store
+~$*
